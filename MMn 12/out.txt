@@ -1,7 +1,0 @@
-Enter the size of the array:
-Enter the elements of the array:
-
------------Results-----------
-Divide & Conquer: Maximum subarray sum is 6, starting at index 3 and ending at index 6
-
-Kadane's Algorithm: Maximum subarray sum is 6, starting at index 3 and ending at index 6
